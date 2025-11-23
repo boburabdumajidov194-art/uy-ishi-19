@@ -1,0 +1,237 @@
+header{
+    width: 1440px;
+    height: 130px;
+    background-color: black;
+    display: flex;
+    
+}
+.q1{
+    width: 75px;
+    height: 70px;
+    position: relative;
+    left: 70px;
+    top: 30px;
+}
+.ota{
+    width: 1000px;
+    height: 70px;
+     display: flex;
+    gap: 50px;
+  justify-content: space-between;
+  margin-left: 200px;
+  align-items: center;
+  position: relative;
+  top: 30px;
+}
+.bola{
+    color: white;
+   text-shadow: 4px 4px 4px white;
+}
+.bola1{
+    width: 1440px;
+    height: 594px;
+    background-image: url(./Rectangle\ 2.png);
+}
+
+.but{
+    width: 600px;
+    height: 70px;
+    background-color: white;
+    border-radius: 15px;
+    position: relative;
+    left: 455px;
+    top: 50px;
+ 
+ 
+}
+.bola2{
+    
+    width: 237px;
+    height: 209px;
+    background-color:rgb(255, 0, 0);
+    position: sticky;
+    color: rgb(255, 0, 0);
+    text-align: center;
+    text-shadow: 2px 2px 2px white;
+    position: relative;
+    left: 100px;
+    top: 200px;
+ }
+.bola3{
+     
+     width: 237px;
+    height: 209px;
+    background-color: rgb(38, 255, 0);
+    
+    position: relative;
+right: 40px;
+    top: 100px; 
+    color: rgb(255, 255, 255);
+    text-shadow: 5px 5px 5px white;
+text-align: center;
+}
+h3{
+    position: absolute;
+    top: 42px;
+    left: 90px;
+}
+.bola4{
+    width: 400px;
+    height: 200px;
+    background-color: red;
+    border-radius: 50px;
+    position: relative;
+    bottom: 20px;
+}
+.bola5{
+    width: 237px;
+    height: 200px;
+    background-color: rgb(0, 255, 0);
+    position: absolute;
+    bottom: 100px;
+    left: 100px;
+    
+}
+.bola6{
+      width: 237px;
+    height: 209px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 2px white;
+    position: relative;
+    top: 120px;
+
+}
+.bola7{
+         width: 237px;
+    height: 209px;
+    background-color:rgb(0, 255, 0);
+  position: relative;
+  
+  left: 110px;
+    color: red;
+    text-shadow: 5px 5px 5px white;
+text-align: center;
+}
+.boss{
+        position: absolute;
+    bottom: 280px;
+    
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px white;
+}
+.boss0{
+    display: flex;
+gap: 70px;
+}
+.boss1{
+    position: relative;
+    left: 550px;
+    top: 160px;
+
+}
+.boss2{
+    margin-left: 600px;
+}
+.h3{
+      color: white;
+    text-shadow: 3px 3px 3px white;
+position: relative;
+top: 100px;
+text-align: center;
+}
+.h3a{
+    color: red;
+    text-shadow: 5px 5px 5px white;
+    
+}
+.h3b{
+ position: relative;
+ left: 165px;
+ color: white;
+    text-shadow: 3px 3px 3px white;
+}
+.king{
+width: 1440px;
+height: 600px;
+background-color: black;
+}
+.but1{
+     width: 600px;
+    height: 70px;
+    background-color: white;
+    border-radius: 15px;
+     position: relative;
+    left: 455px;
+    top: 70px;
+}
+.p4{
+display: flex;
+justify-content: space-around;
+position: relative;
+top: 140px;
+}
+.p1{
+    width: 360px;
+    height: 330px;
+    background-color: brown;
+    color: white;
+    text-align: center;
+}
+.p2{
+     width: 360px;
+    height: 330px;
+    background-color: brown;
+    color: white;
+    text-align: center;
+}
+.p3{
+     width: 360px;
+    height: 330px;
+    background-color: brown;
+    color: white;
+    text-align: center;
+}
+h4{
+    width: 260px;
+    height: 90px;
+    
+}
+.img1{
+    width: 330px;
+    height: 100px;
+}
+.img2{
+    width: 310px;
+    height: 190px;
+}
+footer{
+    background-color: black;
+    width: 1440px;
+    height: 130px;
+    display: flex;
+}
+.ot{
+     width: 1000px;
+    height: 70px;
+     display: flex;
+    
+  justify-content: space-evenly;
+  margin-left: 200px;
+  align-items: end;
+  position: relative;
+  top: 30px;
+  color: white;
+}
+.bol{
+     color: white;
+   text-shadow: 4px 4px 4px white;
+   text-align: end;
+}
